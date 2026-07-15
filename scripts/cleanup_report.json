@@ -1,0 +1,750 @@
+[
+  {
+    "file": "erzincan-acik-gelin-saci.jsx",
+    "changed": false,
+    "words_before": 237,
+    "words_after": 237,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-airtouch.jsx",
+    "changed": false,
+    "words_before": 234,
+    "words_after": 234,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-babylights.jsx",
+    "changed": false,
+    "words_before": 235,
+    "words_after": 235,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-bakir-sac-boyasi.jsx",
+    "changed": false,
+    "words_before": 243,
+    "words_after": 243,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-balyaj.jsx",
+    "changed": false,
+    "words_before": 231,
+    "words_after": 231,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-bolgesel-agda.jsx",
+    "changed": true,
+    "words_before": 6134,
+    "words_after": 4897,
+    "issues_before": [
+      "28 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-cikolata-kahve-sac-boyasi.jsx",
+    "changed": true,
+    "words_before": 244,
+    "words_after": 241,
+    "issues_before": [
+      "1 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-cilt-bakimi.jsx",
+    "changed": true,
+    "words_before": 6601,
+    "words_after": 5671,
+    "issues_before": [
+      "14 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-curtain-bangs.jsx",
+    "changed": false,
+    "words_before": 251,
+    "words_after": 251,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-daginik-topuz.jsx",
+    "changed": true,
+    "words_before": 10454,
+    "words_after": 8768,
+    "issues_before": [
+      "28 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dip-acma-boyama.jsx",
+    "changed": true,
+    "words_before": 6979,
+    "words_after": 5523,
+    "issues_before": [
+      "46 filler paragraph(s)",
+      "29 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dip-acma.jsx",
+    "changed": false,
+    "words_before": 255,
+    "words_after": 255,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dip-boya-kac-haftada.jsx",
+    "changed": false,
+    "words_before": 260,
+    "words_after": 260,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dip-boya-ne-zaman-yapilir.jsx",
+    "changed": false,
+    "words_before": 313,
+    "words_after": 313,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dip-boya.jsx",
+    "changed": true,
+    "words_before": 6057,
+    "words_after": 4432,
+    "issues_before": [
+      "53 filler paragraph(s)",
+      "24 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-dugun-saci.jsx",
+    "changed": false,
+    "words_before": 232,
+    "words_after": 232,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-duvakli-gelin-saci.jsx",
+    "changed": false,
+    "words_before": 236,
+    "words_after": 236,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-duz-fon.jsx",
+    "changed": true,
+    "words_before": 7741,
+    "words_after": 7222,
+    "issues_before": [
+      "12 filler paragraph(s)",
+      "11 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-duz-makyaj.jsx",
+    "changed": true,
+    "words_before": 7096,
+    "words_after": 6014,
+    "issues_before": [
+      "14 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-duz-sac-kesimi.jsx",
+    "changed": false,
+    "words_before": 6015,
+    "words_after": 6015,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-duz-topuz.jsx",
+    "changed": true,
+    "words_before": 9697,
+    "words_after": 8066,
+    "issues_before": [
+      "28 filler paragraph(s)",
+      "23 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-en-cok-tercih-edilen-sac-modelleri.jsx",
+    "changed": true,
+    "words_before": 4944,
+    "words_after": 4376,
+    "issues_before": [
+      "28 filler paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-gelin-basi.jsx",
+    "changed": false,
+    "words_before": 245,
+    "words_after": 245,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-gelin-makyaji.jsx",
+    "changed": false,
+    "words_before": 245,
+    "words_after": 245,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-gelin-saci-fiyatlari.jsx",
+    "changed": false,
+    "words_before": 285,
+    "words_after": 285,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-gelin-saci-rehberi.jsx",
+    "changed": true,
+    "words_before": 5343,
+    "words_after": 5142,
+    "issues_before": [
+      "6 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-hareketli-fon.jsx",
+    "changed": true,
+    "words_before": 7735,
+    "words_after": 6243,
+    "issues_before": [
+      "30 filler paragraph(s)",
+      "14 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kadin-kuaforu-secme-rehberi.jsx",
+    "changed": true,
+    "words_before": 5353,
+    "words_after": 4652,
+    "issues_before": [
+      "15 filler paragraph(s)",
+      "14 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kakul-sac-kesim.jsx",
+    "changed": true,
+    "words_before": 8443,
+    "words_after": 7766,
+    "issues_before": [
+      "11 filler paragraph(s)",
+      "10 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-karamel-ombre.jsx",
+    "changed": false,
+    "words_before": 239,
+    "words_after": 239,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-katli-kesim.jsx",
+    "changed": false,
+    "words_before": 6074,
+    "words_after": 6074,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-keratin-fiyatlari.jsx",
+    "changed": false,
+    "words_before": 267,
+    "words_after": 267,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-keratin-kac-ay-kalir.jsx",
+    "changed": false,
+    "words_before": 297,
+    "words_after": 297,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-keratin-zararli-mi.jsx",
+    "changed": false,
+    "words_before": 263,
+    "words_after": 263,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-keratin.jsx",
+    "changed": true,
+    "words_before": 4771,
+    "words_after": 4349,
+    "issues_before": [
+      "15 filler paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kina-saci.jsx",
+    "changed": false,
+    "words_before": 233,
+    "words_after": 233,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kizil-sac-boyasi.jsx",
+    "changed": false,
+    "words_before": 248,
+    "words_after": 248,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kullu-sari-kimlere-yakisir.jsx",
+    "changed": false,
+    "words_before": 251,
+    "words_after": 251,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-kullu-sari.jsx",
+    "changed": false,
+    "words_before": 245,
+    "words_after": 245,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-lob-kesim.jsx",
+    "changed": false,
+    "words_before": 261,
+    "words_after": 261,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-makyaj-fiyatlari.jsx",
+    "changed": false,
+    "words_before": 278,
+    "words_after": 278,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-makyaj.jsx",
+    "changed": true,
+    "words_before": 8509,
+    "words_after": 7330,
+    "issues_before": [
+      "14 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-manikur-pedikur.jsx",
+    "changed": false,
+    "words_before": 233,
+    "words_after": 233,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-manikur.jsx",
+    "changed": true,
+    "words_before": 6893,
+    "words_after": 5884,
+    "issues_before": [
+      "14 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-masa.jsx",
+    "changed": true,
+    "words_before": 7742,
+    "words_after": 6132,
+    "issues_before": [
+      "30 filler paragraph(s)",
+      "15 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-nisan-saci.jsx",
+    "changed": false,
+    "words_before": 239,
+    "words_after": 239,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-fiyatlari.jsx",
+    "changed": false,
+    "words_before": 294,
+    "words_after": 294,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-kac-saat-surer.jsx",
+    "changed": false,
+    "words_before": 358,
+    "words_after": 358,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-mi-sombre-mi.jsx",
+    "changed": false,
+    "words_before": 253,
+    "words_after": 253,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-ne-kadar-yenilenir.jsx",
+    "changed": false,
+    "words_before": 244,
+    "words_after": 244,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-sonrasi-bakim.jsx",
+    "changed": false,
+    "words_before": 315,
+    "words_after": 315,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre-yaptirmadan-once.jsx",
+    "changed": true,
+    "words_before": 4645,
+    "words_after": 3817,
+    "issues_before": [
+      "30 filler paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-ombre.jsx",
+    "changed": true,
+    "words_before": 6010,
+    "words_after": 4456,
+    "issues_before": [
+      "53 filler paragraph(s)",
+      "25 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-orgu.jsx",
+    "changed": true,
+    "words_before": 9740,
+    "words_after": 8108,
+    "issues_before": [
+      "28 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-pedikur.jsx",
+    "changed": true,
+    "words_before": 6436,
+    "words_after": 5438,
+    "issues_before": [
+      "14 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-percem-kesimi.jsx",
+    "changed": true,
+    "words_before": 10712,
+    "words_after": 8828,
+    "issues_before": [
+      "15 filler paragraph(s)",
+      "48 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-pixie-kesim.jsx",
+    "changed": false,
+    "words_before": 268,
+    "words_after": 268,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-platin-sari.jsx",
+    "changed": false,
+    "words_before": 236,
+    "words_after": 236,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-rofle-balyaj-farki.jsx",
+    "changed": false,
+    "words_before": 250,
+    "words_after": 250,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-rofle-fiyatlari.jsx",
+    "changed": false,
+    "words_before": 274,
+    "words_after": 274,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-rofle-kimlere-yakisir.jsx",
+    "changed": false,
+    "words_before": 306,
+    "words_after": 306,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-rofle.jsx",
+    "changed": true,
+    "words_before": 6106,
+    "words_after": 4431,
+    "issues_before": [
+      "57 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-acma-zararli-mi.jsx",
+    "changed": false,
+    "words_before": 254,
+    "words_after": 254,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-acma.jsx",
+    "changed": false,
+    "words_before": 239,
+    "words_after": 239,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-bakimi.jsx",
+    "changed": false,
+    "words_before": 267,
+    "words_after": 267,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-boyama-fiyatlari.jsx",
+    "changed": true,
+    "words_before": 5356,
+    "words_after": 5078,
+    "issues_before": [
+      "15 filler paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-boyama.jsx",
+    "changed": false,
+    "words_before": 237,
+    "words_after": 237,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-boyasi-kalicilik.jsx",
+    "changed": false,
+    "words_before": 255,
+    "words_after": 255,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-cila.jsx",
+    "changed": true,
+    "words_before": 6034,
+    "words_after": 4432,
+    "issues_before": [
+      "53 filler paragraph(s)",
+      "26 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-kesimi.jsx",
+    "changed": false,
+    "words_before": 242,
+    "words_after": 242,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-onarimi.jsx",
+    "changed": false,
+    "words_before": 266,
+    "words_after": 266,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sac-yikama.jsx",
+    "changed": false,
+    "words_before": 3820,
+    "words_after": 3820,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sari-sac-bakimi.jsx",
+    "changed": false,
+    "words_before": 248,
+    "words_after": 248,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-shadow-root.jsx",
+    "changed": false,
+    "words_before": 239,
+    "words_after": 239,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-sombre.jsx",
+    "changed": true,
+    "words_before": 5977,
+    "words_after": 4380,
+    "issues_before": [
+      "53 filler paragraph(s)",
+      "24 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-takma-kirpik.jsx",
+    "changed": true,
+    "words_before": 5827,
+    "words_after": 5099,
+    "issues_before": [
+      "13 filler paragraph(s)",
+      "13 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-tam-boya.jsx",
+    "changed": true,
+    "words_before": 6242,
+    "words_after": 4604,
+    "issues_before": [
+      "53 filler paragraph(s)",
+      "24 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-tonlama.jsx",
+    "changed": false,
+    "words_before": 240,
+    "words_after": 240,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-topuz-gelin-saci.jsx",
+    "changed": false,
+    "words_before": 251,
+    "words_after": 251,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-tum-vucut-agda.jsx",
+    "changed": true,
+    "words_before": 6212,
+    "words_after": 4959,
+    "issues_before": [
+      "28 filler paragraph(s)",
+      "27 duplicate paragraph(s)"
+    ],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-u-kesim.jsx",
+    "changed": false,
+    "words_before": 269,
+    "words_after": 269,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-v-kesim.jsx",
+    "changed": false,
+    "words_before": 276,
+    "words_after": 276,
+    "issues_before": [],
+    "issues_after": []
+  },
+  {
+    "file": "erzincan-yuz-sekline-gore-sac-kesimi.jsx",
+    "changed": false,
+    "words_before": 242,
+    "words_after": 242,
+    "issues_before": [],
+    "issues_after": []
+  }
+]

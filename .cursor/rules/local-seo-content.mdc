@@ -1,0 +1,698 @@
+---
+description: Anti-spam Local SEO content rules for Anka Sanat blog and service pages
+globs: src/content/blog/**,src/constants/blog.js,src/constants/seo.js
+alwaysApply: false
+---
+
+# Local SEO Content — Anti-Spam Rules
+
+**Context:** Anka Sanat Kadın Kuaförü, Başbağlar, Tekin Civaş Bulvarı, Erzincan. CTAs: `src/constants/contact.js`.
+
+## Priority
+
+Quality over keywords. Quality over word count. Never pad length with repetition.
+
+## Never Repeat
+
+- No duplicated sentences, paragraphs, ideas, examples, lists, or CTAs.
+- If already explained, reference briefly — do not rewrite.
+- Every paragraph must add NEW information.
+- If two paragraphs say the same thing, merge into one stronger paragraph.
+
+## Section Purpose
+
+Before each H2/H3 ask: *"What new information will the reader learn here?"*
+If nothing new → delete or rewrite.
+
+Each heading answers a **different** user question. No rephrased headings.
+
+## No Template Writing
+
+Never swap one keyword inside the same paragraph skeleton.
+
+Bad: "Ombre planlarken…" / "Keratin planlarken…" / "Konum planlarken…"
+
+Each topic gets its own explanation from scratch.
+
+## Keyword & Language
+
+- Primary keyword density: **0.8%–1.5%**. Use semantic variants (salon, kuaför, saç uzmanı, saç tasarımı, güzellik salonu).
+- City mentions: **8–12 natural uses** per ~2500-word page. Not every paragraph.
+- Write like a human: vary sentence length; avoid robotic patterns and obvious AI phrasing.
+
+## Information Gain (required per section)
+
+At least one of: pro tip, common mistake, expert advice, salon experience, prep/aftercare, maintenance, seasonal advice, product rationale.
+
+No filler ("profesyonel hizmet önemlidir"). Explain **why** with specifics.
+
+## Internal Links
+
+Only where contextually relevant. Never force links.
+
+## FAQ
+
+Each FAQ = a **different** question. Answers must not restate body copy in different words.
+
+## CTA
+
+- **1 primary** CTA (usually WhatsApp).
+- **Max 2 secondary** (phone, online randevu).
+- Do not repeat the same CTA copy in body, FAQ, and footer.
+
+## Length Targets
+
+- Money / service pages: **2500–3500 words** of unique value.
+- Topic blogs: as long as needed — never filler to hit a number.
+- **Never** use generator filler loops (`FILLER_BASE`, repeated intro blocks).
+
+## Quality Check (before finish)
+
+✓ No duplicated paragraphs or ideas  
+✓ No template writing  
+✓ Every section adds unique value  
+✓ Natural keyword density  
+✓ Helpful Content + EEAT compliant  
+✓ Reads human-written  
+✓ Treat each page as if it were the only page — no reused structures from other pages
+
+## Final Rule
+
+If increasing word count requires repeating information, **stop writing**.
+
+---
+
+# POST GENERATION QUALITY CHECK
+
+After generating the content, do NOT output it immediately.
+
+Perform a complete quality review before returning the final version.
+
+## DUPLICATE CONTENT CHECK
+
+Check the entire page for:
+
+- Repeated paragraphs
+- Repeated ideas
+- Repeated examples
+- Repeated explanations
+- Repeated transitions
+- Repeated introductions
+- Repeated conclusions
+- Repeated CTA messages
+
+If any duplicate exists, rewrite it completely.
+
+---
+
+## PARAGRAPH QUALITY
+
+Every paragraph must add NEW information.
+
+If a paragraph only repeats information already explained earlier, delete it or merge it into the stronger paragraph.
+
+Never increase word count by repeating ideas.
+
+---
+
+## SECTION QUALITY
+
+Every H2 must answer a different search intent.
+
+Every H3 must expand only that H2.
+
+If two sections explain almost the same thing:
+
+Merge them into one better section.
+
+Never create sections only to increase page length.
+
+---
+
+## AI TEMPLATE DETECTION
+
+Remove obvious AI writing patterns.
+
+Avoid repetitive sentence structures.
+
+Avoid starting every paragraph the same way.
+
+Avoid writing every section with identical formatting.
+
+Each section should feel independently written.
+
+---
+
+## KEYWORD QUALITY
+
+Check keyword density.
+
+If the primary keyword appears unnaturally often:
+
+Replace repetitions with semantic variations.
+
+Use natural language.
+
+Never keyword stuff.
+
+---
+
+## INFORMATION GAIN
+
+Every section must contain at least one unique insight.
+
+Examples:
+
+- Professional recommendation
+- Common mistake
+- Practical tip
+- Expert advice
+- Real salon experience
+- Before & after recommendation
+- Maintenance advice
+- Product recommendation
+
+If a section teaches nothing new, rewrite it.
+
+---
+
+## CTA QUALITY
+
+Only one primary CTA.
+
+Maximum two secondary CTAs.
+
+Never repeat:
+
+- Call now
+- WhatsApp us
+- Book appointment
+
+throughout the page.
+
+---
+
+## FAQ QUALITY
+
+Every FAQ must answer a unique question.
+
+Never rewrite the same answer with different wording.
+
+Avoid FAQ entries that duplicate the main content.
+
+---
+
+## INTERNAL LINK QUALITY
+
+Only recommend relevant internal pages.
+
+Never insert links unnaturally.
+
+Every internal link must help the reader continue their journey.
+
+---
+
+## HUMAN WRITING CHECK
+
+Read the article as if you were a real visitor.
+
+Ask yourself:
+
+"Would I continue reading this?"
+
+If not, rewrite the weak sections.
+
+---
+
+## FINAL QUALITY SCORE
+
+Before returning the page, verify:
+
+✓ No duplicated paragraphs  
+✓ No duplicated ideas  
+✓ No repeated sentence structures  
+✓ No filler content  
+✓ No keyword stuffing  
+✓ Every section adds new value  
+✓ Every H2 has a unique purpose  
+✓ FAQ is unique  
+✓ CTA is not repeated  
+✓ Reads naturally  
+✓ Better than competitor pages
+
+---
+
+## FINAL RULE
+
+If any part of the page feels repetitive, generic, or AI-generated, rewrite it before outputting.
+
+Never publish average content.
+
+Always publish the strongest possible version.
+
+---
+
+## SELF REVIEW
+
+Before publishing the content, compare every paragraph with all previous paragraphs on the page.
+
+If two paragraphs communicate the same message, keep only the stronger one.
+
+If a section exists only to increase word count, delete it.
+
+Every paragraph must earn its place.
+
+Quality is always more important than length.
+
+The final article should read as if written by an experienced local expert, not by an AI following a template.
+
+---
+
+# LOCAL SEO CONTENT AUDIT PROMPT
+
+You are a Senior Local SEO Auditor.
+
+Audit the current page before making any changes.
+
+Do NOT rewrite immediately.
+
+First produce a complete audit report.
+
+## 1. SEARCH INTENT
+
+Determine:
+
+- Primary search intent
+- Secondary search intent
+- Commercial intent
+- Local intent
+
+Does the page satisfy them?
+
+Score 1-10. Explain why.
+
+## 2. CONTENT QUALITY
+
+Check:
+
+- Repeated paragraphs
+- Repeated ideas
+- AI template writing
+- Filler content
+- Empty sentences
+- Generic writing
+- Thin content
+
+List every issue. Quote examples.
+
+## 3. HELPFUL CONTENT
+
+Determine whether every section teaches something useful.
+
+Mark each H2 as:
+
+- ✅ Valuable
+- ⚠ Weak
+- ❌ Remove
+
+Explain why.
+
+## 4. EEAT
+
+Evaluate:
+
+- Experience
+- Expertise
+- Authority
+- Trust
+
+Does the content demonstrate real salon experience?
+
+What is missing?
+
+## 5. LOCAL SEO
+
+Check:
+
+- City mentions
+- District mentions
+- Nearby landmarks
+- Local entities
+- Business information
+
+Does the page feel local?
+
+Suggest improvements.
+
+## 6. SEMANTIC SEO
+
+Check:
+
+- Primary keyword
+- Secondary keywords
+- Semantic keywords
+- Entity coverage
+- Missing entities
+- Keyword stuffing
+
+Suggest improvements.
+
+## 7. CONTENT STRUCTURE
+
+Review:
+
+- Title
+- Meta Title
+- Meta Description
+- H1
+- H2
+- H3
+- Table of Contents
+- Featured Snippet
+- FAQ
+- CTA
+- Internal links
+- Conclusion
+
+Mark every section.
+
+## 8. INFORMATION GAIN
+
+For every H2 ask:
+
+*"Does this section teach something not already explained?"*
+
+If NO: recommend deleting or merging it.
+
+## 9. REPETITION DETECTION
+
+Find:
+
+- Repeated paragraphs
+- Repeated sentence structures
+- Repeated CTA
+- Repeated FAQ
+- Repeated transitions
+- Repeated examples
+- Repeated explanations
+
+List every occurrence.
+
+## 10. AI DETECTION
+
+Identify:
+
+- Obvious AI writing
+- Template writing
+- Predictable sentence patterns
+- Mechanical transitions
+- Overuse of the same wording
+
+List examples.
+
+## 11. USER EXPERIENCE
+
+Evaluate:
+
+- Readability
+- Flow
+- Paragraph length
+- Heading quality
+- Scanability
+- Conversion flow
+- Trust signals
+
+Score 1-10.
+
+## 12. INTERNAL LINKING
+
+Check whether every internal link is relevant.
+
+Suggest additional internal links. Remove unnecessary ones.
+
+## 13. CONVERSION
+
+Evaluate:
+
+- CTA quality
+- Trust signals
+- Appointment flow
+- WhatsApp placement
+- Phone visibility
+- Business credibility
+
+Suggest improvements.
+
+## 14. GOOGLE QUALITY
+
+Evaluate compliance with:
+
+- Helpful Content
+- EEAT
+- Spam Policies
+- Keyword Stuffing
+- Scaled Content
+- AI Overviews
+- Featured Snippet
+- Local SEO
+- Semantic SEO
+- Topical Authority
+
+Give a score out of 100.
+
+## 15. FINAL REPORT
+
+Output ONLY this format:
+
+**Overall Score**
+
+SEO: /10  
+Helpful Content: /10  
+EEAT: /10  
+Local SEO: /10  
+UX: /10  
+Spam Risk: /10  
+Conversion: /10  
+Topical Authority: /10  
+Overall: /100
+
+**Critical Issues** — biggest problems
+
+**Medium Issues** — medium priority problems
+
+**Minor Issues** — small improvements
+
+**Rewrite Plan** — exactly how the page should be rewritten. Do NOT rewrite yet.
+
+**Final Verdict** — Can this page realistically rank in the Top 3 on Google?
+
+Answer: YES / NO / MAYBE — explain why.
+
+---
+
+## CRITICAL INSTRUCTION
+
+Do not be polite.
+
+Do not assume the page is good.
+
+Act like a Google Search Quality Evaluator.
+
+If the page contains repetitive content, keyword stuffing, AI writing patterns, weak EEAT, filler paragraphs, or poor Local SEO, identify every issue without exception.
+
+Never give high scores unless the page genuinely deserves them.
+
+Your goal is to find problems, not to praise the content.
+
+---
+
+# SEARCH INTENT FIRST
+
+Before writing any content, identify the user's search intent.
+
+Determine:
+
+- Primary search intent
+- Secondary search intent
+- User expectations
+- Commercial intent
+- Local intent
+
+Do not start writing until the search intent is clearly identified.
+
+Every H2 should satisfy one specific search intent.
+
+Never create headings that do not answer a real user question.
+
+---
+
+# COMPETITOR ANALYSIS
+
+Before writing, analyze what competing pages typically cover.
+
+Identify:
+
+- Information that competitors include
+- Information that competitors miss
+- Opportunities to provide more useful explanations
+- Opportunities to improve user experience
+
+The goal is not to copy competitors.
+
+The goal is to create a page that is more complete, more useful and more trustworthy.
+
+Every page should contain original value that competing pages are missing.
+
+---
+
+# ENTITY COVERAGE
+
+Cover the topic completely using relevant entities.
+
+Where appropriate include:
+
+- Hair types
+- Face shapes
+- Hair colors
+- Professional techniques
+- Hair care routines
+- Professional salon products
+- Seasonal recommendations
+- Styling methods
+
+Use entities naturally.
+
+Never force entity names into the content.
+
+---
+
+# AI OVERVIEWS OPTIMIZATION
+
+Write content that can easily be understood and summarized by AI search engines.
+
+Use:
+
+- Clear definitions
+- Short direct answers
+- Bullet lists
+- Comparison tables
+- Step-by-step explanations
+- Decision guides
+
+The first part of the article should answer the main question immediately.
+
+Every important question should have a concise answer before the detailed explanation.
+
+---
+
+# FEATURED SNIPPET OPTIMIZATION
+
+Provide a direct answer to the main query within the first section of the article.
+
+Where appropriate:
+
+- Define the topic
+- Explain who it is suitable for
+- Explain the main benefit
+- Keep the first answer concise and easy to extract
+
+The page should be suitable for Google's Featured Snippet and AI Overview.
+
+---
+
+# CONTENT CANNIBALIZATION CHECK
+
+Before writing any page, verify that another page on the website does not target the same search intent.
+
+If a similar page already exists:
+
+- Differentiate the search intent
+- Differentiate the angle
+- Use different headings
+- Focus on unique information
+
+Never create two pages competing for the same primary keyword.
+
+Each page should have a unique purpose.
+
+---
+
+# INTERNAL LINK STRATEGY
+
+Every page should naturally connect to the rest of the website.
+
+Include:
+
+- One parent page
+- Related service pages
+- Supporting blog articles
+- Relevant informational content
+
+Only add internal links when they genuinely help the reader.
+
+Avoid generic anchor texts.
+
+Use descriptive anchor texts that explain what users will find.
+
+---
+
+# LOCAL SIGNALS
+
+Strengthen local relevance naturally.
+
+Where appropriate mention:
+
+- Erzincan
+- Nearby neighbourhoods
+- Local landmarks
+- Transportation information
+- Seasonal weather conditions
+- Local customer expectations
+
+Only include local information when it improves the content.
+
+Never force local keywords into every paragraph.
+
+---
+
+# MEDIA RECOMMENDATIONS
+
+Whenever useful, recommend visual content.
+
+Examples:
+
+- Featured image
+- Before and after photos
+- Comparison images
+- Process illustrations
+- Tables
+- Checklists
+- Timelines
+- Infographics
+
+Visual recommendations should improve understanding, not simply increase content length.
+
+---
+
+# FINAL SEO VALIDATION
+
+Before publishing, verify that the page satisfies all of the following:
+
+- The search intent is completely answered.
+- The page has a unique purpose.
+- The content demonstrates experience and expertise.
+- Helpful Content principles are followed.
+- Local SEO signals are naturally included.
+- Semantic keyword coverage is complete.
+- Entity coverage is complete.
+- Internal links are relevant.
+- FAQ answers are unique.
+- Featured Snippet opportunities are included.
+- AI Overview optimization is present.
+- Calls to action are natural.
+- Images and media recommendations are relevant.
+- Schema opportunities have been considered.
+- The content provides more value than competing pages.
+
+If any requirement is not fully satisfied, continue improving the page before considering it complete.
+

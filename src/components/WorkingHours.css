@@ -1,0 +1,38 @@
+.working-hours {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.working-hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: var(--gray);
+}
+
+.working-hours li span:first-child {
+  font-weight: 500;
+  color: var(--black);
+}
+
+.working-hours__closed span:last-child {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.working-hours--compact li {
+  font-size: 0.75rem;
+}
+
+.about-page__contact-card .working-hours li {
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.about-page__contact-card .working-hours li span:first-child {
+  color: var(--black);
+}

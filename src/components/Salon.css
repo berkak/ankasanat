@@ -1,0 +1,167 @@
+.salon {
+  padding: 5rem 0;
+  background: var(--purple);
+}
+
+.salon__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.salon__header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.salon__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1.25rem;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.salon__badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.salon__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--white);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.salon__title-accent {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.salon__layout {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3rem;
+  align-items: center;
+}
+
+.salon__content {
+  text-align: left;
+}
+
+.salon__lead {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 1.5rem;
+}
+
+.salon__lead strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+.salon__features {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.salon__features li {
+  position: relative;
+  padding-left: 1.35rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.salon__features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+
+.salon__note {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  font-style: italic;
+}
+
+.salon__video-wrap {
+  width: 280px;
+  max-width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.salon__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+@media (max-width: 900px) {
+  .salon__layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .salon__content {
+    text-align: center;
+  }
+
+  .salon__features {
+    align-items: center;
+  }
+
+  .salon__features li {
+    max-width: 360px;
+    text-align: left;
+  }
+
+  .salon__video-wrap {
+    width: 260px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .salon {
+    padding: 3.5rem 0;
+  }
+
+  .salon__header {
+    margin-bottom: 2rem;
+  }
+
+  .salon__video-wrap {
+    border-radius: 14px;
+  }
+}

@@ -1,0 +1,46 @@
+.mobile-topbar {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .mobile-topbar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 110;
+    height: 44px;
+  }
+
+  .mobile-topbar__btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  .mobile-topbar__btn--purple {
+    background: var(--purple);
+    color: var(--white);
+    box-shadow: 0 0 12px rgba(155, 77, 176, 0.4);
+  }
+
+  .mobile-topbar__btn--purple:active {
+    background: var(--purple-dark);
+  }
+
+  .mobile-topbar__btn--white {
+    background: var(--white);
+    color: var(--black);
+    border-left: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .mobile-topbar__btn--white:active {
+    background: var(--gray-light);
+  }
+}

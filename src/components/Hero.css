@@ -1,0 +1,469 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Slider */
+.hero__slider {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.hero__slide--active {
+  opacity: 1;
+}
+
+.hero__slide--desktop {
+  object-position: right center;
+}
+
+.hero__slide--mobile {
+  display: none;
+  object-position: center center;
+}
+
+.hero__slide--mobile.hero__slide--active {
+  animation: heroKenBurns 5s ease forwards;
+}
+
+@keyframes heroKenBurns {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.97) 0%,
+    rgba(0, 0, 0, 0.93) 20%,
+    rgba(0, 0, 0, 0.8) 38%,
+    rgba(0, 0, 0, 0.5) 52%,
+    rgba(0, 0, 0, 0.2) 65%,
+    rgba(0, 0, 0, 0.05) 78%,
+    transparent 90%
+  );
+  z-index: 1;
+}
+
+/* Body */
+.hero__body {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 120px;
+  padding-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.hero__content {
+  max-width: 640px;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid rgba(155, 77, 176, 0.6);
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.75rem;
+  background: rgba(123, 45, 142, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.hero__badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--purple-light);
+  box-shadow: 0 0 8px var(--purple-light);
+}
+
+.hero__title {
+  font-size: clamp(2.4rem, 5vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--white);
+  margin: 0 0 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.hero__title-accent {
+  color: #c77ddb;
+  background: linear-gradient(135deg, #d4a0e8, #9b4db0, #c77ddb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero__desc {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 2rem;
+  max-width: 520px;
+}
+
+/* Actions */
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.hero__actions-row {
+  display: contents;
+}
+
+.hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hero__btn:hover {
+  background: rgba(123, 45, 142, 0.5);
+  border-color: var(--purple-light);
+  transform: translateY(-2px);
+}
+
+.hero__btn--link span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.hero__btn--link small {
+  font-size: 0.65rem;
+  opacity: 0.55;
+  font-weight: 400;
+}
+
+/* Features */
+.hero__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin-top: auto;
+  padding-top: 4rem;
+  border-top: none;
+  max-width: 640px;
+  position: relative;
+}
+
+.hero__features::before {
+  content: '';
+  position: absolute;
+  top: 1.5rem;
+  left: 0;
+  right: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero__feature {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0 1.25rem;
+}
+
+.hero__feature:first-child {
+  padding-left: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero__feature:last-child {
+  padding-right: 0;
+}
+
+.hero__feature-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(155, 77, 176, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c77ddb;
+  background: rgba(123, 45, 142, 0.15);
+  box-shadow: 0 0 12px rgba(155, 77, 176, 0.2);
+}
+
+.hero__feature-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.hero__feature-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  margin: 0 0 0.35rem;
+}
+
+.hero__feature-desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* WhatsApp */
+.hero__whatsapp-wrap {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 200;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__whatsapp-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(37, 211, 102, 0.6);
+  animation: whatsappRing 2s ease-out infinite;
+}
+
+.hero__whatsapp-ring--delay {
+  animation-delay: 1s;
+}
+
+.hero__whatsapp {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  animation: whatsappHeartbeat 2s ease-in-out infinite;
+}
+
+.hero__whatsapp:hover {
+  animation-play-state: paused;
+  transform: scale(1.08);
+}
+
+@keyframes whatsappHeartbeat {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow:
+      0 0 8px rgba(37, 211, 102, 0.5),
+      0 0 16px rgba(37, 211, 102, 0.3);
+  }
+  15% {
+    transform: scale(1.06);
+    box-shadow:
+      0 0 16px rgba(37, 211, 102, 0.8),
+      0 0 32px rgba(37, 211, 102, 0.5),
+      0 0 48px rgba(37, 211, 102, 0.2);
+  }
+  30% {
+    transform: scale(1);
+    box-shadow:
+      0 0 8px rgba(37, 211, 102, 0.5),
+      0 0 16px rgba(37, 211, 102, 0.3);
+  }
+  45% {
+    transform: scale(1.04);
+    box-shadow:
+      0 0 14px rgba(37, 211, 102, 0.7),
+      0 0 28px rgba(37, 211, 102, 0.4);
+  }
+}
+
+@keyframes whatsappRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero__slide--desktop {
+    display: none;
+  }
+
+  .hero__slide--mobile {
+    display: block;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.75) 0%,
+      rgba(0, 0, 0, 0.45) 40%,
+      rgba(0, 0, 0, 0.3) 70%,
+      rgba(0, 0, 0, 0.5) 100%
+    );
+  }
+
+  .hero__body {
+    padding-top: calc(44px + 72px + 1rem);
+    justify-content: flex-start;
+  }
+
+  .hero__badge {
+    margin-bottom: 1.25rem;
+  }
+
+  .hero__title {
+    margin-bottom: 1rem;
+  }
+
+  .hero__desc {
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+  }
+
+  .hero__actions-row {
+    display: flex;
+    gap: 0.65rem;
+  }
+
+  .hero__actions-row .hero__btn {
+    flex: 1;
+    justify-content: center;
+    font-size: 0.78rem;
+    padding: 0.7rem 0.75rem;
+  }
+
+  .hero__btn--wide {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__features {
+    margin-top: 1.25rem;
+    padding-top: 0;
+    border-top: none;
+    max-width: 100%;
+  }
+
+  .hero__features::before {
+    display: none;
+  }
+
+  .hero__feature {
+    padding: 0 0.75rem;
+  }
+
+  .hero__feature:first-child {
+    padding-left: 0;
+  }
+
+  .hero__feature:last-child {
+    padding-right: 0;
+  }
+
+  .hero__feature-desc {
+    font-size: 0.75rem;
+  }
+
+  .hero__whatsapp-wrap {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 54px;
+    height: 54px;
+  }
+
+  .hero__whatsapp {
+    width: 50px;
+    height: 50px;
+  }
+
+  .hero__whatsapp svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero__body {
+    padding-top: calc(44px + 72px + 1.25rem);
+    padding-bottom: 2rem;
+  }
+
+  .hero__features {
+    margin-top: 1rem;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .hero__feature {
+    padding: 0 0.5rem;
+  }
+
+  .hero__feature-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero__feature-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero__feature-title {
+    font-size: 0.68rem;
+  }
+
+  .hero__feature-desc {
+    font-size: 0.7rem;
+    line-height: 1.5;
+  }
+}
